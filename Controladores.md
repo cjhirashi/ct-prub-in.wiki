@@ -52,7 +52,7 @@
 >
 > MAC `9` 
 
-> ### [CUARTO PRUEBAS 1](10021)
+> ### [CUARTO PRUEBAS 1](10021 "Lista de puntos")
 >
 > **CONTROLADOR:** [BAC-5901C](https://www.kmccontrols.com/product/controller-general-purpose-bacnet-aac-clock-mstp/ "Documentación de equipo")
 >
