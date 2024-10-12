@@ -1,1 +1,1 @@
-**Atom Controles** - *info@atomcontroles.com* - @cjhirashi
+**Atom Controles** - <info@atomcontroles.com> - @cjhirashi
