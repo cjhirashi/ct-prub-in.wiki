@@ -2,27 +2,23 @@
 
 ## RED-1 (BACnet MS/TP)
 
-### CHILLER AGUA FRIA - *ClimaFlex* ***FLG Modbus-BACnet***
-
- > DI `11` 
- >
- > MAC `11` 
-
-### CHILLER AGUA HELADA - *ClimaFlex* ***FLG Modbus-BACnet***
-
-> **BACnet** ***MS/TP***
+> ### CHILLER AGUA FRIA - *ClimaFlex* ***FLG Modbus-BACnet***
 >
-> DI `12` 
->
-> MAC `12` 
+>> **DI:** 11 
+>>
+>> **MAC:** 11 
 
-### VIGAS FRIAS - *KMC* ***BAC-5901C***
+> ### CHILLER AGUA HELADA - *ClimaFlex* ***FLG Modbus-BACnet***
+>
+>> **DI:** 12
+>>
+>> **MAC:** 12
 
-> **BACnet** ***MS/TP***
+> ### VIGAS FRIAS - *KMC* ***BAC-5901C***
 >
-> DI `10001` 
->
-> MAC `4`
+>> **DI:** 10001 
+>>
+>> **MAC:** 4
 
 ### PAH-PAF-PAC-UMA02 - *KMC* ***BAC-5901C***
 
@@ -56,13 +52,21 @@
 >
 > MAC `9` 
 
-### [CUARTO PRUEBAS 1](10021)
-
+> ### [CUARTO PRUEBAS 1](10021)
+>
 > **CONTROLADOR:** [BAC-5901C](https://www.kmccontrols.com/product/controller-general-purpose-bacnet-aac-clock-mstp/ "Documentación de equipo")
 >
-> **DI:** 10021 
+>> **DI:** 10021 
+>>
+>> **MAC:** 21 
 >
-> **MAC:** 21 
+> **EXPANSION 1:** [CAN-5901](https://www.kmccontrols.com/product/expansion-io-module-8-ui-8-uo/ "Documentación de equipo")
+>
+>> **ADD:** 1
+>
+> **EXPANSION 2:** [CAN-5901](https://www.kmccontrols.com/product/expansion-io-module-8-ui-8-uo/ "Documentación de equipo")
+>
+>> **ADD:** 2
 
 ### CUARTO PRUEBAS 2 - *KMC* ***BAC-5901C***
 
